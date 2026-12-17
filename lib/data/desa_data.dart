@@ -1,6 +1,5 @@
 import '../models/desa_wisata.dart';
 
-// TODO: verifikasi dengan sumber resmi (Kemenparekraf/Jadesta)
 const List<DesaWisata> desaList = [
   DesaWisata(
     id: 'penglipuran',
